@@ -1,5 +1,7 @@
 Welcome to the saltfs wiki!
-This contains assorted docs which don't have another home. 
+
+Does information belong here? Probably not. It would probably be easier to find on [the main Servo wiki](https://github.com/servo/servo/wiki)
+
 If you move some information to a place where it's more likely to stay up to date, please remove it from this wiki and replace it with a link to the new location.
 
 Most information about Servo's infrastructure is centralized here in the Salt configs. Here are some other relevant links: 
